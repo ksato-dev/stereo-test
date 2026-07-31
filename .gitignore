@@ -1,0 +1,14 @@
+# Python virtual environment
+.venv/
+
+# Claude Code session files
+.claude/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# OS junk
+Thumbs.db
+.DS_Store
